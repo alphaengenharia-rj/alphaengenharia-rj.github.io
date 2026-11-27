@@ -1,6 +1,6 @@
 # Site ALPHA Engenharia e Construção
 
-**Site no ar:** https://claracaeirod-cmd.github.io/alpha-engenharia/
+**Site no ar:** https://alphaengenharia-rj.github.io/
 
 Publicado pelo GitHub Pages a partir da branch `main`. Qualquer alteração enviada para a `main` aparece no site em 1 a 2 minutos.
 
@@ -36,7 +36,7 @@ O raio de 20 px, o recorte e o degradê são aplicados pelo CSS: não precisa ed
 ## Trocar contatos
 - **WhatsApp**: o número está em todos os links `https://wa.me/5521993674473?text=...` do `index.html` e na variável `WHATSAPP_NUMBER` no início do `assets/js/main.js`. Use "Substituir tudo" no editor. O texto depois de `?text=` é a mensagem que já chega preenchida, codificada para URL (dá para gerar em urlencoder.org).
 - **E-mail, Instagram e endereço**: procure por `alphaengenharia16@gmail.com`, `alpha.engdvs` e `Andrade Neves` e troque em todos os lugares, inclusive no bloco `application/ld+json` do `<head>`.
-- **Domínio**: hoje o `<head>` do `index.html` aponta para `https://claracaeirod-cmd.github.io/alpha-engenharia/` (canonical, Open Graph e dados estruturados). Quando o site tiver domínio próprio, troque esse endereço em todos os lugares.
+- **Domínio**: hoje o `<head>` do `index.html` aponta para `https://alphaengenharia-rj.github.io/` (canonical, Open Graph e dados estruturados). Quando o site tiver domínio próprio, troque esse endereço em todos os lugares.
 
 ## Trocar cores e fontes
 Tudo fica em `assets/css/tokens.css`. Mude um valor ali e o site e o `design-system.html` acompanham. Mantenha o contraste mínimo AA (4,5:1 para texto normal); a página do design system mostra os pares aprovados.
